@@ -4,70 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>903 Games</title>
-  <meta name="description" content="903 Games는 한 사람이 만드는 게임 스튜디오입니다. 모바일 방치형 게임 이누다치와 스팀 태스크바 게임 미니디노월드를 만들고 있습니다.">
+  <meta name="description" content="903 Games는 한 사람이 만드는 게임 스튜디오입니다. 태스크바 위에서 공룡들이 모험하는 스팀 게임 미니디노월드를 만들고 있습니다.">
   <meta property="og:title" content="903 Games">
-  <meta property="og:description" content="한 사람이 만드는 게임 스튜디오. 이누다치, 미니디노월드 개발 중.">
+  <meta property="og:description" content="한 사람이 만드는 게임 스튜디오. 미니디노월드 Steam 찜하기 진행 중.">
   <meta property="og:url" content="https://903games.com/">
+  <meta property="og:image" content="https://903games.com/img/minidino/capsule.png">
+  <meta name="theme-color" content="#1a1a1c">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
+  <header class="top">
+    <div class="inner">
       <a class="mark" href="/">903 Games</a>
       <nav aria-label="주요 메뉴">
         <a href="#games">게임</a>
+        <a href="#studio">스튜디오</a>
         <a href="#contact">연락처</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <div class="plate" aria-hidden="true"><span>903</span></div>
-        <div>
-          <h1>작은 방에서 한 사람이 게임을 만듭니다</h1>
-          <p>903 Games는 9월 3일에 문을 연 1인 개발 스튜디오입니다. 지금은 모바일 방치형 게임 이누다치와 바탕화면 아래에서 함께 지내는 스팀 게임 미니디노월드를 만들고 있습니다.</p>
+  <main>
+    <section id="games" class="shelf" aria-label="게임">
+      <div>
+        <a class="banner dino" href="/minidinoworld/" aria-label="미니디노월드 소개 페이지로 가기">
+          <img class="art pixel" src="/img/minidino/hero.png" alt="" width="3840" height="1240">
+          <img class="logo pixel" src="/img/minidino/logo-ko.png" alt="미니디노월드" width="1280" height="235">
+          <span class="ribbon">STEAM 찜하기</span>
+        </a>
+        <p class="tagline">
+          <strong>바탕화면 위의 작은 공룡 세계</strong>
+          <span>마법을 쓰는 티라노와 공룡 동료들이 태스크바 위에서 모험을 떠나요</span>
+        </p>
+        <p class="under"><a href="/minidinoworld/">게임 소개 보기</a> · <a href="/dino/">Steam 상점 페이지</a></p>
+      </div>
+
+      <div>
+        <div class="banner inu flip" role="group" aria-label="이누다치 (준비 중)">
+          <span class="ghost" aria-hidden="true">COMING SOON</span>
+          <span class="ribbon">COMING SOON</span>
+          <div class="title">
+            <h2>이누다치</h2>
+            <p class="kind">모바일 방치형 · Android</p>
+            <span class="soon">준비 중</span>
+          </div>
         </div>
-      </section>
+        <p class="under"><a href="/privacy/">개인정보처리방침</a> · <a href="/probability/">확률 정보</a></p>
+      </div>
+    </section>
 
-      <section id="games" class="games" aria-label="게임">
-        <article class="game inu" id="inudachi">
-          <h2>이누다치</h2>
-          <p class="kind">모바일 방치형 · Android</p>
-          <p>켜 두기만 해도 칼을 든 강아지 무사들이 알아서 싸우고, 다시 들어올 때마다 부쩍 강해진 부대가 기다립니다. 머지, 스킬 뽑기, 유물로 성장하며 사무라이를 구출합니다.</p>
-          <p class="when">2026년 12월 한국 출시 예정</p>
-          <a class="btn" href="/inu/" aria-disabled="true">Google Play에서 보기 (출시 후 열림)</a>
-          <p style="margin:1rem 0 0;font-size:.9rem"><a href="/privacy/">개인정보처리방침</a> · <a href="/probability/">확률 정보</a></p>
-        </article>
+    <section id="studio" class="studio wrap">
+      <h2>903 Games</h2>
+      <p>903 Games는 한 사람이 만드는 게임 스튜디오입니다. 이름은 처음 작업을 시작한 날, 9월 3일에서 왔습니다.</p>
+      <p>혼자 만들기 때문에 작게, 대신 오래 만듭니다.</p>
+      <p class="muted">개발 과정은 SNS에 짧은 영상으로 올리고 있어요. <a href="/links/">모든 채널 보기</a></p>
+    </section>
+  </main>
 
-        <article class="game dino" id="magicdino">
-          <h2>미니디노월드</h2>
-          <p class="kind">PC 태스크바 게임 · Steam</p>
-          <p>창을 가리지 않는 작은 마법 공룡이, 눈길을 줄 때마다 새로 배운 마법을 보여 줍니다. 작업하는 동안 화면 아래 태스크바에서 공룡이 함께 지냅니다.</p>
-          <p class="when">2027년 1월 Steam Desktop Companion Fest 체험판 참가, 2027년 1분기 출시 예정</p>
-          <a class="btn" href="/dino/">Steam 위시리스트에 추가</a>
-        </article>
-      </section>
-
-      <section class="about" id="contact">
-        <div>
-          <h2>스튜디오</h2>
-          <p>스튜디오 이름은 처음 작업을 시작한 날, 9월 3일에서 왔습니다. 혼자 만들기 때문에 작게, 대신 오래 만듭니다.</p>
-          <p>개발 과정은 SNS에 짧은 영상으로 올리고 있습니다. <a href="/links/">모든 채널 보기</a></p>
-        </div>
-        <div>
-          <h2>연락처</h2>
-          <p>게임 문의, 버그 제보, 취재와 협업 모두 아래 주소로 보내 주세요.</p>
-          <p><a href="mailto:contact@903games.com">contact@903games.com</a></p>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>© 2026 903 Games</span>
+  <footer id="contact" class="site">
+    <p class="ask">게임 문의, 버그 제보, 취재와 협업은 이메일로 보내 주세요</p>
+    <a class="mail" href="mailto:contact@903games.com">contact@903games.com</a>
+    <nav aria-label="바로가기">
+      <a href="https://x.com/903games">X</a>
+      <a href="https://www.instagram.com/903games_studio/">Instagram</a>
+      <a href="https://www.tiktok.com/@903games_studio">TikTok</a>
+      <a href="https://www.youtube.com/@903games_studio">YouTube</a>
       <a href="/privacy/">개인정보처리방침</a>
       <a href="/probability/">확률 정보</a>
-      <a href="/links/">SNS</a>
-    </footer>
-  </div>
+    </nav>
+    <span>© 2026 903 Games</span>
+  </footer>
 </body>
 </html>
