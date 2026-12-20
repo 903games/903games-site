@@ -10,12 +10,16 @@
   <meta property="og:url" content="https://903games.com/">
   <meta property="og:image" content="https://903games.com/img/minidino/capsule.png">
   <meta name="theme-color" content="#1a1a1c">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/img/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=3">
+  <script>document.documentElement.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(!window.flipReady){document.querySelectorAll('.card').forEach(function(c){c.classList.add('done')})}},1500)})</script>
+  <script src="/flip.js?v=3" defer></script>
 </head>
 <body>
   <header class="top">
     <div class="inner">
-      <a class="mark" href="/">903 Games</a>
+      <a class="mark" href="/"><img src="/img/brand/logo-wide.png" alt="903 Games" width="1091" height="156"></a>
       <nav aria-label="주요 메뉴">
         <a href="#games">게임</a>
         <a href="#studio">스튜디오</a>
@@ -26,7 +30,7 @@
 
   <main>
     <section id="games" class="shelf" aria-label="게임">
-      <div>
+      <div class="card-container"><div class="card">
         <a class="banner dino" href="/minidinoworld/" aria-label="미니디노월드 소개 페이지로 가기">
           <img class="art pixel" src="/img/minidino/hero.png" alt="" width="3840" height="1240">
           <img class="logo pixel" src="/img/minidino/logo-ko.png" alt="미니디노월드" width="1280" height="235">
@@ -37,10 +41,10 @@
           <span>마법을 쓰는 티라노와 공룡 동료들이 태스크바 위에서 모험을 떠나요</span>
         </p>
         <p class="under"><a href="/minidinoworld/">게임 소개 보기</a> · <a href="/dino/">Steam 상점 페이지</a></p>
-      </div>
+      </div></div>
 
-      <div>
-        <div class="banner inu flip" role="group" aria-label="이누다치 (준비 중)">
+      <div class="card-container"><div class="card">
+        <div class="banner inu" role="group" aria-label="이누다치 (준비 중)">
           <span class="ghost" aria-hidden="true">COMING SOON</span>
           <span class="ribbon">COMING SOON</span>
           <div class="title">
@@ -50,11 +54,11 @@
           </div>
         </div>
         <p class="under"><a href="/privacy/">개인정보처리방침</a> · <a href="/probability/">확률 정보</a></p>
-      </div>
+      </div></div>
     </section>
 
     <section id="studio" class="studio wrap">
-      <h2>903 Games</h2>
+      <h2><img src="/img/brand/logo-stack.png" alt="903 Games" width="353" height="231"></h2>
       <p>903 Games는 한 사람이 만드는 게임 스튜디오입니다. 이름은 처음 작업을 시작한 날, 9월 3일에서 왔습니다.</p>
       <p>혼자 만들기 때문에 작게, 대신 오래 만듭니다.</p>
       <p class="muted">개발 과정은 SNS에 짧은 영상으로 올리고 있어요. <a href="/links/">모든 채널 보기</a></p>
