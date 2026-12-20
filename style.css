@@ -77,8 +77,10 @@ a:hover { color: var(--bright); }
 }
 
 /* ───────── 게임 배너 (사다리꼴) ───────── */
-.shelf { padding: 3rem 0 1rem; display: grid; gap: 4.5rem; }
-@media (max-width: 40rem) { .shelf { padding-top: 1.75rem; gap: 3rem; } }
+/* 게임 하나가 화면 하나를 채운다 */
+.shelf { padding: 1rem 1rem 0; display: grid; gap: 1rem; }
+@media (max-width: 40rem) { .shelf { padding: 0.75rem 0.75rem 0; gap: 0.75rem; } }
+.shelf .banner { max-width: none; height: calc(100vh - 3.25rem - 2rem); height: calc(100svh - 3.25rem - 2rem); min-height: 26rem; max-height: 60rem; }
 
 .banner {
   position: relative; display: block; text-decoration: none; color: inherit;
@@ -100,12 +102,14 @@ a:hover { color: var(--bright); }
 }
 
 /* 미니디노월드 배너 */
-.banner.dino { --ribbon: #2b7a0b; background: #7fb2f0; }
+.banner.dino { --ribbon: #2b7a0b; background: #7eb4f6; }   /* 그림 맨 위 하늘색과 같게 */
 .banner.dino .art {
-  width: 100%; height: clamp(15rem, 36vw, 27rem); object-fit: cover; object-position: 30% 100%;
+  position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); transform-origin: 50% 100%;
+  width: 100%; min-width: 46rem; height: auto;
 }
+.banner.dino:hover .art { transform: translateX(-50%) scale(1.015); }
 .banner.dino .logo {
-  position: absolute; left: 50%; top: 9%; transform: translateX(-50%);
+  position: absolute; left: 50%; top: 16%; transform: translateX(-50%);
   width: min(52%, 28rem); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25));
 }
 .tagline {
@@ -120,7 +124,6 @@ a:hover { color: var(--bright); }
 /* 이누다치 배너 (커밍순) */
 .banner.inu {
   --ribbon: var(--inu);
-  height: clamp(15rem, 30vw, 22rem);
   background:
     radial-gradient(ellipse at 70% 20%, rgba(200,69,60,0.35), transparent 60%),
     repeating-linear-gradient(135deg, rgba(255,255,255,0.025) 0 2px, transparent 2px 22px),
@@ -305,3 +308,10 @@ footer.site nav a:hover { color: var(--bright); }
 /* 문서 페이지 상단 로고 */
 .wrap > header.top .mark { line-height: 0; }
 .wrap > header.top .mark img { height: 1.6rem; width: auto; }
+
+/* 휴대폰: 게임 카드 그림을 크게, 주인공 티라노가 보이게 */
+@media (max-width: 40rem) {
+  .shelf .banner { height: calc(100vh - 3.25rem - 1.5rem); height: calc(100svh - 3.25rem - 1.5rem); }
+  .banner.dino .art, .banner.dino:hover .art { width: auto; min-width: 0; height: 58%; left: -33%; transform: none; max-width: none; }
+  .banner.dino .logo { width: 82%; top: 14%; }
+}
