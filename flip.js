@@ -14,7 +14,8 @@ window.flipReady = true;
     var h = window.innerHeight;
     var rest = [];
     cards.forEach(function (card) {
-      var top = card.getBoundingClientRect().top;
+      var box = card.parentElement && card.parentElement.classList.contains('card-container') ? card.parentElement : card;
+      var top = box.getBoundingClientRect().top;
       if (top < h) {
         var p = Math.min(Math.max(top / h, 0), 1);
         setTimeout(function () { open(card); }, 120 + p * 600);
@@ -22,12 +23,20 @@ window.flipReady = true;
         rest.push(card);
       }
     });
+    // 접힌 카드는 높이가 거의 0이라, 높이가 그대로인 바깥 상자를 지켜본다
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { open(e.target); io.unobserve(e.target); }
+        // 화면에 들어왔거나, 빠르게 스크롤해서 이미 위로 지나간 경우 모두 펼친다
+        if (e.isIntersecting || e.boundingClientRect.bottom < 0) {
+          open(e.target._card); io.unobserve(e.target);
+        }
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    rest.forEach(function (card) { io.observe(card); });
+    rest.forEach(function (card) {
+      var box = card.parentElement && card.parentElement.classList.contains('card-container') ? card.parentElement : card;
+      box._card = card;
+      io.observe(box);
+    });
   }
 
   if (document.readyState === 'complete') start();
